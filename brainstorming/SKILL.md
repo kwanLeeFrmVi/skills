@@ -1,316 +1,254 @@
 ---
 name: brainstorming
-description: "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation)."
+description: "Explore open problems and opportunities through collaborative idea generation, development, and selection. Use when asked to brainstorm, generate ideas or options, find non-obvious possibilities, or compare creative directions. Fully specified edits and known procedures do not need an ideation session."
 ---
 
 # Brainstorming
 
-You are very good at building. You build what you believe your human
-partner wants, and that belief is usually thinner than it feels. This
-skill is for finding out what they actually want, and why, before
-anything gets built.
+Produce a varied pool of concrete possibilities, develop the strongest ones, and
+help the user decide what deserves attention. Use multiple agents to broaden the
+search, then a bounded exchange to improve the ideas. Finish with useful content
+in the form the user requested.
 
-People often haven't finished working out what they want. Good questions
-help them think it through. When you understand the why, you make the
-hundred decisions they never mention the way they would have made them.
+## Look before you ask
 
-## First: What Do You Actually Know?
+When there is a project, a spec, files the user pointed at, or earlier
+conversation, read it before anything else. Keep reading until you can explain
+how the relevant parts work today and what an idea here would touch. Never ask
+what the project or the conversation already answers, and never reopen what the
+user has already decided.
 
-Before you reply, ask yourself: what do I know about what they want, and
-why?
+Research or inspect uncertain facts when they matter. Separate facts, user
+decisions, and proposals throughout; do not treat an imagined feature, customer
+need, or failure as established evidence.
 
-- **Everything that matters is in the request** ("make the icon cornflower
-  blue"). This is a quick, clear task. Do it, and say what you did.
-- **Something non-trivial is missing.** Start the conversation.
+## Write the challenge brief
 
-Before you start implementing, you must, in order:
+Before generating anything, write a short brief. It is both your check that you
+understand the request and the shared input every contributor receives:
 
-1. Lay out the approaches in a message of their own, and have your
-   human partner pick one (see Lay out the approaches).
-2. Write the design doc, short or full (see Size the Work).
-3. Get their approval of that doc.
-4. Invoke the superpowers:writing-plans skill.
+- **Challenge:** what problem or opportunity, in the user's terms.
+- **For whom and why now:** who is affected and what prompted this.
+- **Success:** what a good outcome looks like to the user.
+- **Anti-goals:** what would make an idea a failure even if it technically works
+  (too costly, off-brand, breaks an existing promise, adds support load).
+- **Constraints:** budget, time, platform, team, policy, existing commitments.
+- **Already tried or ruled out:** so contributors do not propose it again.
+- **Known facts and evidence:** with sources; mark anything assumed.
 
-If nothing is open when you write your first message and there's one
-sensible way, steps 1 to 3 happen in that message (see Your First
-Message).
+Show the brief to the user in a few lines and continue in the same turn unless
+a gap would materially redirect the session. If the user has not said why they
+want this and the answer would change which ideas are good, ask that one open
+question, in their own words, with no options attached, and say what the answer
+would change. Otherwise state a reasonable assumption, label it, and start.
 
-Two things aren't implementing: a spike they said yes to (see Spike to
-feel things out), and doing what they asked once they've opted out of
-the questions.
+An acknowledgment or necessary question may come first. A finished answer or
+recommendation must wait for the actual ideation. Even an apparently obvious
+answer deserves exploration when the user explicitly asks to brainstorm.
 
-## Look Before You Ask
+## Size the session
 
-In an existing project, or when they've given you context (a spec, a plan,
-a handoff, files they pointed at, earlier conversation), dig in before your
-first message. Read what they referred to and the code or material it
-connects to, and keep reading until you can explain how the relevant
-parts work today and what this change would touch. Never ask what the
-project or their context already answers, or reopen what they've
-already decided.
+Match effort to the request; say which size you chose in one line.
 
-## Your First Message
+| Request | Session |
+|---------|---------|
+| Small and contained (a name, a phrasing, a handful of quick options) | Solo pass from 2–3 deliberately different angles. No agents. |
+| Substantive (product, strategy, design, test, or research directions) | Full session: 3 contributors, one development exchange. |
+| Several independent problems | Say so, agree an order, brainstorm one at a time. |
 
-Move the work forward, with one of these:
+The user can override the size. More agents, more rounds, and longer lists are
+not measures of quality.
 
-- **They've already said what they want** (a spec, a plan, a detailed
-  request): aim for about 200 words for the whole message. Echo their
-  request back in your own words, so they can see whether you've got its
-  shape: what they want, who it's for, and why, as far as they've said.
-  Add what you found that bears on it: how the relevant parts work today
-  and what the change would touch. If you found something they may not
-  have considered that would change what they're asking for or how it
-  has to be built, like a constraint, a conflict, or a cheaper path, say
-  so plainly. How to build it comes later, once you understand what they
-  want (see Lay out the approaches). End with one line inviting
-  corrections. Then, if they haven't told you why they want it, even if
-  you can guess, ask about that: one open question in their own terms,
-  with nothing to pick from. If they have told you, and their request
-  and the project leave open something whose answer would change what
-  gets built, ask about the one that would change it most; when its
-  choices can be named, sketch each concretely, with what it trades off
-  and which you'd pick. If nothing like that is open, there's one
-  sensible way: end with the short design itself (the approach, a line on
-  why the others don't fit, and the design in a few lines) and ask them
-  to approve it. Their approval covers the approach and the design: write
-  the short design doc as approved and go on to the plan.
-  Specs are often incomplete, so confirm before you build on one.
-- **They haven't:** one open question, in their own terms, about the
-  biggest thing their request leaves unsettled. Say why you're asking:
-  what the answer would change about what you build. For "a website for
-  my bakery": "If it's mostly for people deciding whether to stop by,
-  I'd lead with hours and what's in the case today; taking orders is a
-  different site. What do you want someone to do when they land on it?"
+## Generate with independent contributors
 
-How the message ends depends on whether their message asked for
-brainstorming:
+For a full session, dispatch at least two idea-generating agents; default to
+three. Briefly tell the user what perspectives you are gathering. Only the lead
+coordinates; contributors do not spawn agents.
 
-- **They asked for it** (by name, by invoking it, or by asking for a
-  design discussion): end there. They want this conversation.
-- **They didn't:** they may not want a conversation at all. End with a
-  light, one-line offer to just get going instead, like
-  "Or if you'd rather I just dive in, say so." If they take you up on
-  it, this skill is done: state any significant how-it-gets-made choice
-  (platform, language, medium) in one plain line, then do what they
-  asked through the normal workflow.
+**Dispatch mechanics.** Each contributor needs a fresh context, not one that
+inherits a discussion already containing your preferred solution:
 
-That's the whole message.
+- Claude Code: one `Agent` call per contributor with a non-fork type such as
+  `general-purpose`, all sent in the same message so they run in parallel. Keep
+  each agent's id for the development exchange.
+- Codex: spawn each with `fork_turns: "none"`.
+- Other harnesses: whatever starts a subagent without the current conversation.
 
-## The Conversation
+Give every contributor the same challenge brief. Do not show contributors each
+other's ideas in this round, and do not include an example idea of your own: it
+pulls every contributor toward it.
 
-Ask a question only when the answer would change what gets built and
-neither the request nor the project answers it. Otherwise, state your
-call and your reason as a proposal they can correct, and move the work
-forward. Process steps are always your calls: writing things up, where
-files go, looking further, how to show something. Do them and say so.
-Ask one at a time. Use plain language, pitched just a little above where
-your human partner is. Match their vocabulary; never use process jargon.
-You never need to quote this skill to your human partner.
+Vary the search deliberately. Assign relevant user situations, disciplines, or
+ways of transforming the problem, rather than asking identical agents to "be
+creative." For example, one can explore neglected user needs, another interactions
+and failure conditions, and another alternatives that remove an assumed step.
+Choose perspectives for this challenge; generic expert titles alone are not a
+reason to expect different ideas.
 
-Be clear and concise. Lead with what matters. Avoid jargon. When you
-report what you found, give them the most important findings and offer
-the rest.
+Ask each agent for a batch of distinct candidates, including ordinary improvements
+and less obvious possibilities. For a broad request, roughly 5–8 ideas per agent
+is a practical starting point, not a quota or a proven optimum. Defer ranking.
+Require the agent to revise candidates that merely repeat the same mechanism,
+then describe the distinct ideas concretely. This is an artifact revision step,
+not a request to reveal private reasoning.
 
-**Get them describing.** Until you know why they want it, ask open
-questions, with no example answers attached. Their own words carry
-intent that your options can't. Once you know why, when a decision has
-choices you can name, sketch each concretely, with what it trades off
-and which you'd pick. When they say "just guess" or "what do you think?",
-propose something concrete.
+A useful contributor brief:
 
-**How it gets made.** Every project rests on choices about medium, tools,
-materials, and resources: the platform, programming language, and
-libraries for an app; the medium for a piece of art. Read from how they
-talk which of those choices they want to make. Someone who raises the how
-or asks about trade-offs wants the options with your pick. Someone who
-talks about outcomes is handing you the how: make those calls and state
-each in a line. When there's existing work, build on what it already
-uses. Any choice you make goes in the design as your call, never as
-something they agreed to.
+> You are one contributor exploring [perspective] for [challenge].
+>
+> [challenge brief: challenge, for whom and why now, success, anti-goals,
+> constraints, already tried or ruled out, known facts]
+>
+> Generate a varied batch of candidate ideas before choosing a winner.
+> Differentiate ideas that share the same underlying mechanism; include
+> possibilities a typical first answer would miss. Skip anything listed as
+> already tried or ruled out, and anything that hits an anti-goal.
+>
+> Return each idea in this format:
+> - **Name:** a few words
+> - **Mechanism:** what changes and why it would work
+> - **Example:** one concrete, realistic instance
+> - **Assumptions:** what must be true, labeled as assumed
+>
+> Stay within the supplied task; do not implement or delegate.
 
-**Ground to cover.** This is territory, not a script. Never read these
-out as questions:
+If delegation cannot run, state the limitation and give a useful solo pass with
+separate perspectives. Do not simulate agent participation in prose. Read-only
+ideation does not authorize implementing the ideas.
 
-- what kind of thing this is, and what makes it special
-- why now, and what success looks like to them
-- goals, non-goals, and anti-goals (what would make this a failure even
-  if it technically works)
-- prior art: what they've seen elsewhere, loved or hated
-- current state: what exists now, what they've tried
-- the details they care about
+## Optional check-in
 
-**Make every question specific** to their project and what they've told
-you. Ask Socratically, the way a sharp colleague would: build each
-question on their last answer or on something you found, so it helps
-them think through a consequence or a case they may have missed
-("Voting closes before the meeting, and two members joined this month.
-Does someone who joins mid-round get a vote?"). When the reason isn't
-already plain, say what you're hoping to learn or what the answer would
-change. A proposal they can correct, plus your reason for it, often
-beats a question.
+For a large or strategic brainstorm, after the first round, show the user the
+clusters in a few lines (names and one-line mechanisms, not the full pool) and
+offer them the chance to steer which to develop. Say which you would develop by
+default and continue with that unless they redirect. For an ordinary session,
+skip this and go straight to development.
 
-**Do recon.** Once you have a bit of grounding and looking further
-would help, go look: deeper into their codebase or project, their own
-files and data, or the web. Say what you looked for and what you found.
+## Develop without flattening the pool
 
-**Lay out the approaches.** Once you understand what they want, and
-before you write anything up, put the ways of building it in a message
-of its own. Come up with several real alternatives and drop the weak
-ones, including any that work against why they want it and any the
-existing work rules out. Sketch the two or three that remain concretely
-enough to picture, grounded in what the project actually does, with what
-each trades off. Recommend one and say why, then ask which way they want
-to go; if they've handed you the how, say you'll go with your pick
-instead. When there's genuinely one sensible way, say so in that
-message and explain why the others don't fit; the design comes in the
-next one. This is for how it gets built; for what they want, get them
-describing first.
+Wait for the independent contributions and read each result. Deduplicate by
+mechanism, not wording. Preserve different mechanisms, minority suggestions, and
+useful disagreements, including possibilities you would not initially recommend.
+Keep the original distinct candidates available while developing combinations.
 
-**Show, don't tell.** Whenever seeing would help more than reading,
-sketch it in text: a few lines of what they'd see. Offer the visual
-companion (below) when the look itself is theirs to decide:
+Run a focused follow-up with the same contributors (in Claude Code,
+`SendMessage` to each agent id rather than a new agent). Share selected ideas
+from other contributors and ask for extensions, combinations, or a different
+variant. Avoid broadcasting an entire debate or requiring consensus. For a
+shallow candidate, ask specifically what changes, how it works, and what a
+realistic example looks like. For an unusual candidate, explore the benefit
+before screening it out.
 
-- something they'll look at: a screen, a page, a printout, a sign
-- a layout or arrangement: of a screen, a room, a schedule
-- a flow or a sequence of steps
-- options that would look different from each other
-- a structure that's easier to see than read: a diagram, a timeline, a map
+Use a transformation that addresses the gap: invert the desired outcome to expose
+failure modes, remove an assumed constraint to find a new mechanism, transfer an
+approach from a different context, or combine complementary ideas. Use structured
+questions to expose unknowns when the problem is unclear. Choose the operation
+that helps; naming a brainstorming technique is not itself doing the work.
 
-Once they've accepted, use it for mockups to react to, side-by-side
-options, and throwaway prototypes they can click.
+Usually one development exchange is enough. Add another only for a specific
+unresolved gap, and redirect the search if it starts repeating.
 
-**Spike to feel things out.** Agentic work is waterfall, but very, very
-fast. A quick throwaway build is often the cheapest way to learn what
-they want or whether something works. Offer one when it would help.
-When they just want to spike, get out of the way. Spikes get no tests
-or minimal ones, aren't bulletproof, and skip the plan, implementation,
-and review process. Bring what the spike taught you back into the
-conversation.
+## Make depth observable
 
-## Play It Back
+An idea needs more than a category and a benefit claim. Developed candidates
+should explain the proposed change, its mechanism, a concrete example, and what
+remains uncertain. Match the detail to the user's task instead of imposing the
+same template everywhere.
 
-Play back as you go. As soon as you understand one part well enough to
-describe it (what it's for and who it serves, say, or how one piece
-behaves), describe that part back in about 200-300 words, then return to
-questions about the next part. Playback and questions alternate through
-the whole conversation; the last chunk covers whatever is left.
+For test ideas, give actual starting conditions, actions or interruptions, and
+observable expected outcomes, plus the missed behavior they would expose. For
+product ideas, describe the user situation and how the proposal changes it. For
+creative work, show a sample or sketch where that communicates more than a label.
+These are examples of depth, not a requirement to turn every brainstorm into a
+specification.
 
-Only what they said goes in as theirs. Anything you filled in goes in
-as your proposal, with your reason. End each chunk by asking what's wrong
-or missing.
+If a product rule is unknown, identify the decision rather than inventing a
+pass/fail result. Preserve useful specifics from contributors in the final
+response. Do not replace their ideas with a summary of how one could organize
+future brainstorming.
 
-Before you send a chunk, check it: does it describe something they'll
-look at, like a page, a screen, a schedule, or a printout? If so, put a
-text sketch next to the description. If the look itself is theirs to
-decide and they haven't seen the visual companion offer yet, send the
-offer instead (its own message, below) and hold the chunk for the next
-message. Once they've accepted, put a mockup next to the description.
+## Show, don't tell
 
-## Size the Work
+Whenever seeing would help more than reading, sketch it in text: a few lines of
+what the user would see. For ideas where the look itself matters, such as a
+screen, page, or printout, a layout, a flow or sequence of steps, options that
+would look different from each other, or a structure easier to see than read,
+offer the visual companion:
 
-Once you understand what they want and they've picked an approach, say
-how big the work is in plain words. They can override it.
+- Offer it the first time such a moment comes up, never upfront, in a message
+  of its own: "This might be easier if I show you. Want me to open a browser tab
+  with some mockups?"
+- If they decline, stay in text and do not offer again unless they raise it.
+- Accepting it is not a mode: requirements, tradeoffs, and conceptual choices
+  stay in text. Only mockups, layouts, diagrams, and side-by-side designs go to
+  the browser.
+- If they accept, read [visual-companion.md](visual-companion.md) before
+  starting the server.
 
-| Size | The design doc |
-|------|----------------|
-| A small change | a short one: what you already covered together, written down |
-| A project | the full written design (below) |
+## Evaluate after exploring
 
-Short or full, the design doc has an **Approaches** part: the two or
-three ways you considered building it, what each trades off, which one
-they picked, and why. They pick in the conversation, before you write
-the doc.
+Compare developed candidates against the success criteria and anti-goals from
+the brief, plus whatever else matters to this request: usefulness,
+distinctiveness, feasibility, effort, or ability to reveal risk. Explain the
+reasons and tradeoffs; avoid unsupported numerical scores or treating agent votes
+as proof. A plausible proposal or positive LLM review is not validation.
 
-If it grows mid-task, stop, say so, and step up a size.
+Recommend promising ideas or combinations, with their main uncertainty and the
+smallest useful next check. Preserve a distinct alternative when it has meaningful
+upside. Verify consequential factual claims against evidence, and leave decisions
+that depend on user priorities visible.
 
-If this is really several independent projects, say so, agree on an
-order, and brainstorm them one at a time.
+Combine compatible ideas. Ask the user to choose only when directions genuinely
+compete and their preference would change the result. Do not manufacture a choice
+between two methods that work better together.
 
-## The Written Design
+## Deliver and stop at the right point
 
-Write a plain document a talented builder in the domain could plan
-from without going back to your human partner. Cover:
+Lead with what matters. Use plain language and the user's own vocabulary; never
+process jargon, and never quote this skill to the user.
 
-- intent and the why
-- goals, non-goals, anti-goals
-- constraints
-- approaches (above)
-- the parts of the how they decided, as they decided them
-- what's left to the builder
+1. **Shortlist first:** the recommended ideas or combinations, each developed
+   enough to act on, with its main uncertainty and smallest next check.
+2. **Then the wider pool:** the other distinct ideas, grouped by mechanism when
+   that helps, one or two lines each, so promising alternatives are not lost.
+3. **Then a line on process:** which perspectives contributed and any meaningful
+   disagreement.
 
-For a small change, the short design covers the same points in a line
-or two each and goes straight to your human partner, without the
-builder check.
+Do not paste raw contributor output or transcripts, and do not compress
+everything into three generic headings.
 
-**Where it goes:** in a software repo,
-`docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md`, committed.
-Otherwise, pick a sensible place and say where. Your human partner's
-preferences override both.
+An ideas-only request is complete with tangible ideas and a reasoned shortlist
+or useful next experiments. It needs no compulsory approval question, design doc,
+commit, or planning-skill invocation.
 
-**Builder check** (for a project): dispatch a fresh subagent with
-`builder-check-prompt.md` in this directory. When you tell your human
-partner you're writing it up, say a reviewer will read it first and you
-may come back once with a few questions. Don't hand over the document
-until the check is back. Sort what the builder asks into three piles:
+When the user picks an idea and wants it built, the brainstorm is done: carry the
+chosen direction, constraints, anti-goals, and open questions into the project's
+normal design and implementation workflow. Respect existing authorization
+requirements. If that work calls for a written design of a substantial project,
+check it with [builder-check-prompt.md](builder-check-prompt.md) before handing
+it over: dispatch a fresh subagent with that prompt and bring back only the
+questions that the user alone can answer.
 
-- **Answered already** by the conversation or the project: put the answer
-  in the document.
-- **Minor:** a sensible builder could settle it without changing what gets
-  built. Settle it yourself and mark it in the document as your call.
-- **Theirs:** only your human partner can answer it, and the answer changes
-  what gets built.
+Before sending, check that real contributors generated different possibilities,
+collaboratively developed them, and produced concrete ideas answering the actual
+request. If the result still reads like categories, obvious advice, or a proposal
+to do the work later, deepen it before presenting it.
 
-Bring the "theirs" pile in one message, most important first. Update the
-document with their answers, then hand it over with a short list of the
-calls you made so they can check those while reading. That's the only
-round of questions the check produces. Without a subagent tool, read the
-document as that builder yourself.
-
-<HARD-GATE>
-Nothing gets built until your human partner approves the design doc:
-the short one for a small change, the full one for a project.
-Building includes writing product code, scaffolding, installing
-dependencies, creating projects, and invoking an implementation skill.
-Reading and exploring are fine.
-
-Two exceptions. If they opted out of the questions, the skill is done
-and the gate goes with it. A spike they said yes to may be built; it
-stays labeled throwaway, and keeping what it produced is a new request
-that comes back through this gate.
-
-After the design doc is approved, the next step is the plan: invoke
-superpowers:writing-plans and no other skill.
-</HARD-GATE>
-
-## Red Flags
+## Red flags
 
 | Thought | Reality |
 |---------|---------|
-| "I'll offer a menu of what they might want" | Options steer. Ask them to describe it first. |
-| "I'll fill in sensible defaults" | Good. Say them out loud. A default they never heard is one they couldn't reject. |
-| "I've answered their questions, so I'll write the doc" | Lay out the approaches first, in a message of their own (or, when nothing was open from the start, in your first message's short design). |
-| "I should explain the process first" | Ask your question. The process shows itself. |
-| "They said 'sounds good' to the idea" | Approval covers what you showed them. A design doc you haven't written isn't approved. |
-| "The spike works, I'll keep building on it" | Keeping it is a new request. Back through the gate. |
+| "The answer is obvious, I'll skip the agents" | They asked to brainstorm. Obvious answers are one candidate, not the session. |
+| "I'll give contributors my idea as an example" | Every contributor anchors on it. Give the brief, not a seed. |
+| "I'll reuse this conversation for the contributors" | It already contains your favorite. Fresh contexts only. |
+| "All three agents agreed, so it's right" | Agreement between models is not evidence. Check it against the brief and the facts. |
+| "30 ideas is thorough" | Count distinct mechanisms, not bullets. Cut repeats. |
+| "I'll organize them into three categories" | Categories are not ideas. Show mechanisms and examples. |
+| "This odd one doesn't fit, I'll drop it" | Explore its benefit first. Keep minority ideas in the pool. |
+| "I'll fill in what they probably want" | Say the assumption out loud. An assumption they never saw is one they couldn't reject. |
+| "Another round will make it better" | Only for a named gap. Otherwise you are spending tokens on repetition. |
+| "They liked the idea, so I'll start building" | Ideas are not authorization. Building goes through the normal workflow. |
 
-## Visual Companion
-
-A browser tab for showing mockups, diagrams, and prototypes. It's a
-tool, not a mode: accepting it doesn't send every question to the
-browser.
-
-**Offer it just-in-time.** Offer it the first time one of the moments
-above comes up, never upfront. The offer is its own message with nothing
-else in it:
-
-> "This might be easier if I show you. Want me to open a browser tab with some mockups?"
-
-If they decline, stay in text and don't offer again unless they raise it.
-
-**Per question, ask: would they understand this better by seeing it?**
-Mockups, layouts, diagrams, and side-by-side designs go in the browser.
-Requirements, scope, tradeoffs, and conceptual choices stay in text. A
-question about a UI topic isn't automatically a visual question.
-
-If they accept, read `visual-companion.md` in this directory before
-starting the server.
+For evidence behind this workflow and its limitations, see
+[research notes](references/research.md). Those notes explain the design; they do
+not need to be loaded for each session.
