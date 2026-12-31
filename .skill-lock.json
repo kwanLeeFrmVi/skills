@@ -11,15 +11,29 @@
     "fx",
     "gemini-cli",
     "github-copilot",
+    "goose",
     "kilo",
     "kimi-code-cli",
     "opencode",
     "pi",
     "warp",
     "zed",
+    "zencoder",
     "claude-code"
   ],
+  "lastSelectedScope": "global",
   "skills": {
+    "antialgorithm": {
+      "commit": "71e13cd50228f9191d941e969ed5cb4b3f952224",
+      "installedAt": "2026-12-26T18:39:04.724Z",
+      "pluginName": "antialgorithm",
+      "skillFolderHash": "71e13cd50228f9191d941e969ed5cb4b3f952224",
+      "skillPath": "SKILL.md",
+      "source": "mankidev/antialgorithm",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mankidev/antialgorithm.git",
+      "updatedAt": "2026-12-26T18:39:04.724Z"
+    },
     "brainstorming": {
       "installedAt": "2026-11-06T04:07:34.713Z",
       "skillFolderHash": "ebd5b1afb600976b12a4c07fedd9c408c1e82f97",
@@ -317,6 +331,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
       "updatedAt": "2026-12-09T06:44:33.452Z"
+    },
+    "unslop": {
+      "commit": "896748a3220f50b16070b065941d9abba9e9b4f3",
+      "installedAt": "2026-12-14T05:32:37.688Z",
+      "skillFolderHash": "caa4a8f64b538616a2e1cf37505f419195efc27e",
+      "skillPath": "skills/unslop/SKILL.md",
+      "source": "heydamir/unslop",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/heydamir/unslop.git",
+      "updatedAt": "2026-12-14T05:32:37.688Z"
     },
     "vercel-react-best-practices": {
       "installedAt": "2026-09-28T03:05:00.375Z",
